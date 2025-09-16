@@ -1,0 +1,45 @@
+# macOS system files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Compiled files
+*.class
+*.pyc
+*.pyo
+__pycache__/
+*.so
+*.dylib
+*.exe
+*.out
+*.o
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Language specific
+# Java
+*.jar
+target/
+
+# Python
+venv/
+env/
+*.egg-info/
+
+# C/C++
+*.a
+*.lib
